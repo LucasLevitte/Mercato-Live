@@ -112,6 +112,7 @@ async function translateItem(item){
    if(v.title&&v.summary&&!/QUERY LENGTH LIMIT EXCEEDED/i.test(v.title+" "+v.summary)){
     item.translatedTitle=v.title;
     item.translatedSummary=v.summary;
+    item.translationFailed=false;
     return;
    }
    localStorage.removeItem(key);
@@ -137,19 +138,25 @@ async function translateItem(item){
 
    const translated=[];
 
-   for(const chunk of chunks){
+   for(let i=0;i<chunks.length;i++){
+    const chunk=chunks[i];
     const url=`https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=autodetect|${lang}`;
+
     const r=await fetch(url);
     if(!r.ok)throw new Error("Translation unavailable");
 
     const data=await r.json();
     const result=data?.responseData?.translatedText;
 
-    if(!result||/QUERY LENGTH LIMIT EXCEEDED/i.test(result)){
+    if(!result||/QUERY LENGTH LIMIT EXCEEDED|MYMEMORY WARNING/i.test(result)){
      throw new Error("Translation failed");
     }
 
     translated.push(result);
+
+    if(i<chunks.length-1){
+     await new Promise(resolve=>setTimeout(resolve,1000));
+    }
    }
 
    return translated.join(" ");
@@ -157,6 +164,8 @@ async function translateItem(item){
 
   item.translatedTitle=await translateText(item.title);
   item.translatedSummary=await translateText(item.summary||"");
+
+  item.translationFailed=false;
 
   localStorage.setItem(key,JSON.stringify({
    title:item.translatedTitle,
