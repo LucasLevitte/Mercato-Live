@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:46:51.796088+00:00",
+  "generatedAt": "2027-01-01T10:44:50.221564+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -24,6 +24,18 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+      "title": "All done deals from January 2027",
+      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T10:33:06+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
     {
       "id": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
       "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
@@ -283,18 +295,6 @@
       "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
       "pubDate": "2026-12-17T20:14:44+00:00",
       "source": "The Guardian",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
-      "title": "All done deals from September-December 2026",
-      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-05T13:44:24+00:00",
-      "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
