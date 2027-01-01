@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:26:42.966338+00:00",
+  "generatedAt": "2027-01-01T07:45:33.010276+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -19,7 +19,8 @@
     },
     {
       "source": "Get French Football News",
-      "ok": false
+      "ok": true,
+      "count": 3
     }
   ],
   "items": [
@@ -31,7 +32,9 @@
       "pubDate": "2027-01-01T00:00:05+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
@@ -41,7 +44,9 @@
       "pubDate": "2026-12-31T21:00:19+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
@@ -51,7 +56,9 @@
       "pubDate": "2026-12-31T20:39:11+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
@@ -61,7 +68,9 @@
       "pubDate": "2026-12-31T20:03:49+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
@@ -71,7 +80,21 @@
       "pubDate": "2026-12-31T19:07:30+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
+      "title": "PROFILE | Moussa Niakhaté – Lyon’s gamble pays off",
+      "summary": "Eyebrows were raised when Olympique Lyonnais broke their transfer record to sign Moussa Niakhaté from Nottingham Forest in July 2024. The €31.9m fee represented a significant investment, particularly for a…",
+      "link": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
+      "pubDate": "2026-12-31T17:39:11+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
@@ -81,7 +104,33 @@
       "pubDate": "2026-12-31T17:09:59+01:00",
       "source": "Transfermarkt",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2026/sporting-cp-set-their-sights-on-lyon-defender-moussa-niakhate/",
+      "title": "Sporting CP set their sights on Lyon defender Moussa Niakhaté",
+      "summary": "Sporting CP are reported to have made Olympique Lyonnais’ Moussa Niakhaté (30) one of their targets for the winter transfer window, according to information from CNN Portugal. Whilst no negotiations…",
+      "link": "https://www.getfootballnewsfrance.com/2026/sporting-cp-set-their-sights-on-lyon-defender-moussa-niakhate/",
+      "pubDate": "2026-12-31T15:34:02+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2026/profile-underrated-samir-chergui-overcomes-competition-to-come-to-the-fore-at-paris-fc/",
+      "title": "PROFILE | Underrated Samir Chergui overcomes competition to come to the fore at Paris FC",
+      "summary": "Samir Chergui wasn’t the player that you perhaps expected would establish himself at the heart of the Paris FC defence. Diego Coppola, ever since his move, initially on loan from…",
+      "link": "https://www.getfootballnewsfrance.com/2026/profile-underrated-samir-chergui-overcomes-competition-to-come-to-the-fore-at-paris-fc/",
+      "pubDate": "2026-12-31T15:00:00+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
@@ -91,7 +140,9 @@
       "pubDate": "2026-12-31T12:49:00+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
@@ -101,7 +152,9 @@
       "pubDate": "2026-12-31T08:05:56+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
@@ -111,7 +164,9 @@
       "pubDate": "2026-12-31T07:00:46+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
@@ -121,7 +176,9 @@
       "pubDate": "2026-12-30T23:15:21+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
@@ -131,7 +188,9 @@
       "pubDate": "2026-12-30T13:04:08+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
@@ -141,7 +200,9 @@
       "pubDate": "2026-12-29T09:00:00+01:00",
       "source": "Transfermarkt",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
@@ -151,7 +212,9 @@
       "pubDate": "2026-12-29T08:21:46+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
@@ -161,7 +224,9 @@
       "pubDate": "2026-12-28T10:00:19+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
@@ -171,7 +236,9 @@
       "pubDate": "2026-12-28T10:00:16+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
@@ -181,7 +248,9 @@
       "pubDate": "2026-12-28T08:46:22+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.transfermarkt.co.uk/palmer-5th-lewis-skelly-11th-ampadu-40th-the-50-most-valuable-british-players-in-the-world/view/news/488825",
@@ -191,7 +260,9 @@
       "pubDate": "2026-12-23T09:57:20+01:00",
       "source": "Transfermarkt",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
@@ -201,7 +272,9 @@
       "pubDate": "2026-12-22T16:32:04+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
@@ -211,7 +284,9 @@
       "pubDate": "2026-12-21T19:10:44+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
@@ -221,7 +296,9 @@
       "pubDate": "2026-12-17T20:14:44+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
@@ -231,7 +308,9 @@
       "pubDate": "2026-12-05T13:44:24+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
@@ -241,7 +320,9 @@
       "pubDate": "2026-09-23T11:25:10+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
@@ -251,7 +332,9 @@
       "pubDate": "2026-09-22T08:59:39+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-new-contract-xabi-alonso",
@@ -261,7 +344,9 @@
       "pubDate": "2026-09-11T12:55:05+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending",
@@ -271,7 +356,9 @@
       "pubDate": "2026-09-08T17:00:44+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-the-premier-leagues-big-spenders",
@@ -281,7 +368,9 @@
       "pubDate": "2026-09-04T16:53:12+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/03/andoni-iraola-defends-liverpool-transfer-strategy-turned-down-options",
@@ -291,7 +380,9 @@
       "pubDate": "2026-09-03T21:30:10+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.theguardian.com/football/2026/sep/03/gabriel-martinelli-leaves-arsenal-al-hilal",
@@ -301,7 +392,9 @@
       "pubDate": "2026-09-03T17:26:25+00:00",
       "source": "The Guardian",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss",
@@ -311,7 +404,9 @@
       "pubDate": "2026-07-21T05:47:13+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
-      "verified": false
+      "verified": false,
+      "approved": false,
+      "rejected": false
     }
   ]
 }
