@@ -50,6 +50,7 @@ def collect(name, url):
         summary = clean(get("description", "summary", "content"))
         if not title or not link:
             continue
+
         if not re.search(
             r"transfer|transfert|mercato|signing|joins|loan|offre|"
             r"negotiat|négoci|rumou?r|official|officiel|confirmed",
@@ -69,21 +70,46 @@ def collect(name, url):
             "summary": summary[:2200],
             "link": link,
             "pubDate": date,
-            "source": name,
-            "status": "À vérifier",
-            "verified": False
+            "source": name
         })
     return articles
 
 def main():
+    path = Path("data/news.json")
+    previous = {}
+
+    if path.exists():
+        try:
+            old_data = json.loads(path.read_text(encoding="utf-8"))
+            old_items = old_data if isinstance(old_data, list) else old_data.get("items", [])
+            previous = {
+                item.get("link") or item.get("url"): item
+                for item in old_items
+                if item.get("link") or item.get("url")
+            }
+        except Exception as error:
+            print("Anciennes données illisibles :", error)
+
     items = {}
     sources = []
+
     for name, url in SOURCES.items():
         try:
             found = collect(name, url)
-            sources.append({"source": name, "ok": True, "count": len(found)})
+            sources.append({
+                "source": name,
+                "ok": True,
+                "count": len(found)
+            })
+
             for item in found:
+                old = previous.get(item["link"], {})
+                item["status"] = old.get("status", "À vérifier")
+                item["verified"] = old.get("verified", False)
+                item["approved"] = old.get("approved", False)
+                item["rejected"] = old.get("rejected", False)
                 items.setdefault(item["link"], item)
+
         except Exception as error:
             print(name, ":", error)
             sources.append({"source": name, "ok": False})
@@ -94,8 +120,8 @@ def main():
         reverse=True
     )[:250]
 
-    Path("data").mkdir(exist_ok=True)
-    Path("data/news.json").write_text(
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(
         json.dumps({
             "generatedAt": datetime.now(timezone.utc).isoformat(),
             "collectionIntervalMinutes": 15,
@@ -104,7 +130,10 @@ def main():
         }, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )
+
     print("Articles collectés :", len(ordered))
+    print("Validations conservées :", sum(1 for x in ordered if x["verified"]))
 
 if __name__ == "__main__":
     main()
+
