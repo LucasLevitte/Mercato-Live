@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:30:24.921495+00:00",
+  "generatedAt": "2027-01-01T17:25:32.148125+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -19,7 +19,8 @@
     },
     {
       "source": "Get French Football News",
-      "ok": false
+      "ok": true,
+      "count": 1
     }
   ],
   "items": [
@@ -90,6 +91,18 @@
       "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T19:07:30+00:00",
       "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
+      "title": "PROFILE | Moussa Niakhaté – Lyon’s gamble pays off",
+      "summary": "Eyebrows were raised when Olympique Lyonnais broke their transfer record to sign Moussa Niakhaté from Nottingham Forest in July 2024. The €31.9m fee represented a significant investment, particularly for a…",
+      "link": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
+      "pubDate": "2026-12-31T17:39:11+00:00",
+      "source": "Get French Football News",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
