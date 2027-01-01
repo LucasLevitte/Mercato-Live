@@ -238,8 +238,11 @@ async function refresh(){
   feed.replaceChildren(emptyMessage(tr("noConnection")));
   $("#total").textContent="0";
  }else{
-  await Promise.allSettled(allItems.map(translateItem));
-  render();
+  for(let i=0;i<allItems.length;i+=2){
+ await Promise.allSettled(allItems.slice(i,i+2).map(translateItem));
+ await new Promise(resolve=>setTimeout(resolve,1500));
+} 
+   render();
  }
 
  renderFavorites();
