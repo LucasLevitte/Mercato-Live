@@ -25,6 +25,65 @@ function cleanText(value=""){const doc=new DOMParser().parseFromString(String(va
 function classify(item){const text=`${item.title||""} ${cleanText(item.description||"")}`;if(officialWords.test(text))return"Officiel";if(negotiationWords.test(text))return"Négociation";return"Rumeur";}
 function relativeDate(value){const date=new Date(value);if(Number.isNaN(date.getTime()))return tr("unknownDate");const mins=Math.floor(Math.max(0,Date.now()-date.getTime())/60000);if(mins<60)return tr("minAgo",{n:mins});const hours=Math.floor(mins/60);if(hours<24)return tr("hourAgo",{n:hours});const days=Math.floor(hours/24);if(days<7)return tr("dayAgo",{n:days});return date.toLocaleDateString(lang,{day:"2-digit",month:"short"});}
 function safeHost(url){try{return new URL(url).hostname.replace(/^www\./,"")}catch{return"Source"}}
+function emptyMessage(message){
+ const div=document.createElement("div");
+ div.className="empty";
+ div.textContent=message;
+ return div;
+}
+
+function render(){
+ const query=search.value.trim().toLowerCase();
+
+ const filtered=allItems.filter(item=>{
+  const matchesFilter=filter==="Tous"||item.status===filter;
+  const text=`${item.title} ${item.summary} ${item.source}`.toLowerCase();
+  return matchesFilter&&text.includes(query);
+ });
+
+ $("#total").textContent=allItems.length;
+
+ feed.replaceChildren();
+
+ if(!filtered.length){
+  feed.append(emptyMessage(query?tr("emptySearch"):tr("emptyFeed")));
+  return;
+ }
+
+ filtered.forEach(item=>feed.append(makeCard(item)));
+}
+
+function renderFavorites(){
+ const root=$("#favoritesFeed");
+ if(!root)return;
+
+ root.replaceChildren();
+
+ if(!favorites.size){
+  root.append(emptyMessage(tr("emptyFavorites")));
+  return;
+ }
+
+ favorites.forEach(item=>{
+  root.append(makeCard(item));
+ });
+}
+
+function toggleFavorite(item){
+ if(favorites.has(item.link)){
+  favorites.delete(item.link);
+ }else{
+  favorites.set(item.link,item);
+ }
+
+ localStorage.setItem(
+  "ml-favorites",
+  JSON.stringify([...favorites.values()])
+ );
+
+ renderFavorites();
+ render();
+}
 function makeCard(item){
  const article=document.createElement("article");article.className="card";
  const top=document.createElement("div");top.className="cardtop";
