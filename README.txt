@@ -1,7 +1,10 @@
-MERCATO LIVE V3
+MERCATO LIVE V4 — ARTICLES INTERNES ET TRADUCTION
 
-Version 3 adds working bottom navigation, saved articles (favourites), search tab shortcut, and six interface languages: French, English, Spanish, German, Portuguese and Italian.
+Cette version ajoute :
+- Une page article interne : un clic sur une actualité ouvre une page Mercato Live.
+- Le lien vers le média d'origine est placé à la fin de l'article.
+- Traduction automatique des titres et extraits RSS vers la langue sélectionnée (français, anglais, espagnol, allemand, portugais, italien), via MyMemory. La traduction nécessite une connexion et peut être temporairement indisponible ou limitée.
+- Les extraits sont ceux fournis par les flux RSS. Ils ne constituent pas l'article intégral du média et ne doivent pas être présentés comme une enquête ou un article original complet.
+- Le statut officiel / négociation / rumeur reste une classification automatique susceptible d'erreurs.
 
-The selected language and saved article URLs are stored locally in the browser. Article headlines and summaries remain in the publisher's original language. RSS feeds are loaded through RSS2JSON; availability and refresh timing depend on the external service and feed providers. Classification as official / negotiation / rumour is heuristic and can be wrong.
-
-Deploy the contents of this folder to the root of your GitHub Pages repository (main branch, / root). After deployment, refresh the site. If it is installed as a PWA, close and reopen it or reload it once so the new service worker cache is used.
+Publication : téléverser les fichiers de ce dossier à la racine du dépôt GitHub Pages (branche main, dossier /). Remplacer les anciens fichiers, puis valider le commit. Recharger le site. Si l'application est installée, la fermer puis la rouvrir pour charger le nouveau service worker.
