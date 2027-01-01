@@ -94,13 +94,8 @@ async function refresh(){
   ok=merged.length?1:0;
   usedJson=true;
  }catch(error){
-  const results=await Promise.allSettled(SOURCES.map(loadFeed));
-  results.forEach(r=>{
-   if(r.status==="fulfilled"){
-    ok++;
-    merged.push(...r.value);
-   }
-  });
+  merged=[];
+  ok=0;
  }
 
  const seen=new Set();
@@ -111,7 +106,7 @@ async function refresh(){
  }).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));
 
  $("#updated").textContent=new Date().toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"});
- connection.textContent=ok?(usedJson?"FLUX AUTOMATIQUE":`${ok}/${SOURCES.length} SOURCES`):tr("offline");
+ connection.textContent=ok?(usedJson?"FLUX AUTOMATIQUE":tr("offline")):tr("offline");
  connection.className="connection "+(ok?"good":"bad");
 
  if(!ok){
