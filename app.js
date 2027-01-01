@@ -118,7 +118,7 @@ async function loadCollectedFeed(){
  if(!Array.isArray(data.items))throw new Error("Format JSON invalide");
 
  return data.items
-  .filter(item=>item.approved===true && item.rejected!==true && item.verified===true)
+  .filter(item=>item.rejected!==true)
   .map(item=>{
    const x={
     title:cleanText(item.title),
@@ -127,9 +127,10 @@ async function loadCollectedFeed(){
     link:item.link,
     pubDate:item.pubDate,
     source:item.source||"Mercato Live",
-    verified:true
+    verified:item.verified===true
    };
-   return {...x,status:item.status||"Rumeur"};
+   const manuallyValidated=item.verified===true && item.approved===true;
+   return {...x,status:manuallyValidated?item.status:classify(x)};
   })
   .filter(x=>x.title&&x.link);
 }
