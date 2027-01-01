@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:30:05.957561+00:00",
+  "generatedAt": "2027-01-01T12:18:34.255587+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "source": "The Guardian",
@@ -20,7 +20,7 @@
     {
       "source": "Get French Football News",
       "ok": true,
-      "count": 2
+      "count": 1
     }
   ],
   "items": [
@@ -29,7 +29,7 @@
       "title": "All done deals from January 2027",
       "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T10:33:06+00:00",
+      "pubDate": "2027-01-01T11:35:03+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
@@ -115,18 +115,6 @@
       "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
       "pubDate": "2026-12-31T17:09:59+01:00",
       "source": "Transfermarkt",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.getfootballnewsfrance.com/2026/sporting-cp-set-their-sights-on-lyon-defender-moussa-niakhate/",
-      "title": "Sporting CP set their sights on Lyon defender Moussa Niakhaté",
-      "summary": "Sporting CP are reported to have made Olympique Lyonnais’ Moussa Niakhaté (30) one of their targets for the winter transfer window, according to information from CNN Portugal. Whilst no negotiations…",
-      "link": "https://www.getfootballnewsfrance.com/2026/sporting-cp-set-their-sights-on-lyon-defender-moussa-niakhate/",
-      "pubDate": "2026-12-31T15:34:02+00:00",
-      "source": "Get French Football News",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
@@ -235,18 +223,6 @@
       "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
       "pubDate": "2026-12-28T10:00:16+00:00",
       "source": "The Guardian",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "summary": "Loans have become big business for clubs in the Premier League.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T08:46:22+00:00",
-      "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
