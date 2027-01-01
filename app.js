@@ -229,7 +229,7 @@ async function refresh(){
   feed.replaceChildren(emptyMessage(tr("noConnection")));
   $("#total").textContent="0";
  }else{
-  await Promise.allSettled(allItems.slice(0,18).map(translateItem));
+  await Promise.allSettled(allItems.map(translateItem));
   render();
  }
 
