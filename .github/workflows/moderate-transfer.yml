@@ -1,0 +1,74 @@
+
+name: Moderation des transferts
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_url:
+        description: "Lien exact de l'article dans data/news.json"
+        required: true
+        type: string
+      decision:
+        description: "Décision de modération"
+        required: true
+        type: choice
+        options:
+          - Officiel
+          - Négociation
+          - Rumeur
+          - Refuser
+
+permissions:
+  contents: write
+
+jobs:
+  moderate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperer le site
+        uses: actions/checkout@v4
+
+      - name: Appliquer la decision
+        env:
+          ARTICLE_URL: ${{ inputs.article_url }}
+          DECISION: ${{ inputs.decision }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+
+          path = "data/news.json"
+          with open(path, "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          items = data if isinstance(data, list) else data.get("items", data.get("news", []))
+          url = os.environ["ARTICLE_URL"].strip()
+          decision = os.environ["DECISION"]
+
+          found = False
+          for item in items:
+              link = item.get("link") or item.get("url")
+              if link == url:
+                  found = True
+                  item["status"] = decision
+                  item["verified"] = True
+                  item["approved"] = decision != "Refuser"
+                  item["rejected"] = decision == "Refuser"
+                  break
+
+          if not found:
+              print("Article introuvable : vérifie le lien.")
+              sys.exit(1)
+
+          with open(path, "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+
+          print("Moderation appliquee :", decision)
+          PY
+
+      - name: Enregistrer la moderation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          git commit -m "Moderation d'un transfert" || echo "Aucun changement"
+          git push
