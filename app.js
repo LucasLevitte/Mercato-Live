@@ -102,7 +102,7 @@ function renderArticle(){if(!activeArticle)return;const item=activeArticle;const
 async function translateItem(item){
  if(lang==="en"&&item.translationLang==="en")return;
 
- const key=`ml-translation-v3-${lang}-${item.link}`;
+ const key=`ml-translation-v4-${lang}-${item.link}`;
 
  try{
   const cached=localStorage.getItem(key);
@@ -140,7 +140,7 @@ async function translateItem(item){
 
    for(let i=0;i<chunks.length;i++){
     const chunk=chunks[i];
-    const url=`https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=autodetect|${lang}`;
+    const url=`https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=autodetect|${lang}&de=Mercatolive.com%40gmail.com`;
 
     const r=await fetch(url);
     if(!r.ok)throw new Error("Translation unavailable");
