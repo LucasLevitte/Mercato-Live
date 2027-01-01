@@ -102,7 +102,7 @@ function renderArticle(){if(!activeArticle)return;const item=activeArticle;const
 async function translateItem(item){
  if(lang==="en"&&item.translationLang==="en")return;
 
- const key=`ml-translation-v2-${lang}-${item.link}`;
+ const key=`ml-translation-v3-${lang}-${item.link}`;
 
  try{
   const cached=localStorage.getItem(key);
@@ -148,9 +148,13 @@ async function translateItem(item){
     const data=await r.json();
     const result=data?.responseData?.translatedText;
 
-    if(!result||/QUERY LENGTH LIMIT EXCEEDED|MYMEMORY WARNING/i.test(result)){
-     throw new Error("Translation failed");
-    }
+    if(
+ !result||
+ /QUERY LENGTH LIMIT EXCEEDED|MYMEMORY WARNING/i.test(result)||
+ (lang!=="en"&&result.trim().toLowerCase()===chunk.trim().toLowerCase()&&chunk.length>30)
+){
+ throw new Error("Translation failed");
+}
 
     translated.push(result);
 
