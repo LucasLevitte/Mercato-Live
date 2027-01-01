@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:48:34.951696+00:00",
+  "generatedAt": "2027-01-01T09:46:51.796088+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -20,7 +20,7 @@
     {
       "source": "Get French Football News",
       "ok": true,
-      "count": 3
+      "count": 2
     }
   ],
   "items": [
@@ -114,18 +114,6 @@
       "summary": "Sporting CP are reported to have made Olympique Lyonnais’ Moussa Niakhaté (30) one of their targets for the winter transfer window, according to information from CNN Portugal. Whilst no negotiations…",
       "link": "https://www.getfootballnewsfrance.com/2026/sporting-cp-set-their-sights-on-lyon-defender-moussa-niakhate/",
       "pubDate": "2026-12-31T15:34:02+00:00",
-      "source": "Get French Football News",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.getfootballnewsfrance.com/2026/profile-underrated-samir-chergui-overcomes-competition-to-come-to-the-fore-at-paris-fc/",
-      "title": "PROFILE | Underrated Samir Chergui overcomes competition to come to the fore at Paris FC",
-      "summary": "Samir Chergui wasn’t the player that you perhaps expected would establish himself at the heart of the Paris FC defence. Diego Coppola, ever since his move, initially on loan from…",
-      "link": "https://www.getfootballnewsfrance.com/2026/profile-underrated-samir-chergui-overcomes-competition-to-come-to-the-fore-at-paris-fc/",
-      "pubDate": "2026-12-31T15:00:00+00:00",
       "source": "Get French Football News",
       "status": "À vérifier",
       "verified": false,
