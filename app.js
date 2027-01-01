@@ -242,11 +242,18 @@ async function refresh(){
   feed.replaceChildren(emptyMessage(tr("noConnection")));
   $("#total").textContent="0";
  }else{
-  for(let i=0;i<allItems.length;i+=2){
- await Promise.allSettled(allItems.slice(i,i+2).map(translateItem));
- await new Promise(resolve=>setTimeout(resolve,1500));
-} 
-   render();
+  render();
+
+  (async()=>{
+    for(let i=0;i<allItems.length;i+=2){
+      await Promise.allSettled(
+        allItems.slice(i,i+2).map(translateItem)
+      );
+      render();
+      renderFavorites();
+      await new Promise(resolve=>setTimeout(resolve,1500));
+    }
+  })();
  }
 
  renderFavorites();
