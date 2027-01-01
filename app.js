@@ -43,58 +43,57 @@ function renderArticle(){if(!activeArticle)return;const item=activeArticle;const
 async function translateItem(item){
  if(lang==="en"&&item.translationLang==="en")return;
 
- const key=`ml-translation-${lang}-${item.link}`;
+ const key=`ml-translation-v2-${lang}-${item.link}`;
 
  try{
   const cached=localStorage.getItem(key);
+
   if(cached){
    const v=JSON.parse(cached);
-   item.translatedTitle=v.title;
-   item.translatedSummary=v.summary;
-   return;
+   if(v.title&&v.summary&&!/QUERY LENGTH LIMIT EXCEEDED/i.test(v.title+" "+v.summary)){
+    item.translatedTitle=v.title;
+    item.translatedSummary=v.summary;
+    return;
+   }
+   localStorage.removeItem(key);
   }
 
   async function translateText(text){
+   if(!text)return "";
+
    const chunks=[];
-   const sentences=text.match(/[^.!?\n]+[.!?\n]*/g)||[text];
+   let remaining=text;
 
-   let current="";
+   while(remaining.length>0){
+    let end=Math.min(350,remaining.length);
 
-   for(const sentence of sentences){
-    if((current+sentence).length>400&&current){
-     chunks.push(current);
-     current="";
+    if(end<remaining.length){
+     const space=remaining.lastIndexOf(" ",end);
+     if(space>150)end=space;
     }
 
-    while(sentence.length>400){
-     if(current){
-      chunks.push(current);
-      current="";
-     }
-     chunks.push(sentence.slice(0,400));
-     sentence=sentence.slice(400);
-    }
-
-    current+=sentence;
+    chunks.push(remaining.slice(0,end));
+    remaining=remaining.slice(end);
    }
-
-   if(current)chunks.push(current);
 
    const translated=[];
 
    for(const chunk of chunks){
     const url=`https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=autodetect|${lang}`;
     const r=await fetch(url);
-    if(!r.ok)throw new Error("translation unavailable");
+    if(!r.ok)throw new Error("Translation unavailable");
 
     const data=await r.json();
     const result=data?.responseData?.translatedText;
 
-    if(!result)throw new Error("empty translation");
+    if(!result||/QUERY LENGTH LIMIT EXCEEDED/i.test(result)){
+     throw new Error("Translation failed");
+    }
+
     translated.push(result);
    }
 
-   return translated.join("");
+   return translated.join(" ");
   }
 
   item.translatedTitle=await translateText(item.title);
