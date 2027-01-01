@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b110e"><meta name="description" content="Mercato Live — actualités et transferts du football mondial.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Mercato Live</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">↔</div><div><b>MERCATO <span>LIVE</span></b><small>LE FOOTBALL BOUGE. ON LE SAIT.</small></div></div>
+  <div class="connection" id="connection">PRÊT</div>
+</header>
+<main>
+  <section class="hero"><div class="eyebrow"><i></i> CENTRE DU MERCATO</div><h1>Le mercato<br><em>ne dort jamais.</em></h1><p>Les dernières infos transferts du football mondial.</p>
+  <div class="stats"><div><b id="total">—</b><small>ARTICLES</small></div><div><b>MONDE</b><small>COUVERTURE</small></div><div><b id="updated">—</b><small>DERNIÈRE MAJ</small></div></div></section>
+  <section class="toolbar"><div class="section-title">Fil du mercato <span class="live"><i></i> ACTUALITÉS</span></div><button id="refresh" class="refresh">↻ Actualiser</button></section>
+  <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher un joueur, club ou pays…" autocomplete="off"></div>
+  <nav class="filters" aria-label="Filtres">
+    <button class="active" data-filter="Tous">Tout</button><button data-filter="Officiel">Officiels</button><button data-filter="Négociation">Négociations</button><button data-filter="Rumeur">Rumeurs</button>
+  </nav>
+  <div class="source-line" id="sourceLine">Sources : Transfermarkt, BBC Sport, The Guardian et Get French Football News</div>
+  <div id="feed" class="feed"><div class="loading">Chargement des actualités…</div></div>
+  <div class="notice"><b>À savoir :</b> les articles proviennent de flux RSS publics. Le classement Officiel / Négociation / Rumeur est automatique à partir du titre et du résumé : il peut se tromper. Ouvre toujours l'article d'origine pour vérifier. Les mises à jour dépendent de la fréquence de publication et du cache des sources.</div>
+</main>
+<footer><div class="tab selected">⌂<small>ACTUALITÉS</small></div><div class="tab">☆<small>FAVORIS</small></div><div class="tab">◎<small>RECHERCHE</small></div><div class="tab">☰<small>PARAMÈTRES</small></div></footer>
+<script src="app.js"></script>
+</body></html>
