@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:54:52.592071+00:00",
+  "generatedAt": "2027-01-01T20:34:43.955219+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "source": "The Guardian",
@@ -19,8 +19,7 @@
     },
     {
       "source": "Get French Football News",
-      "ok": true,
-      "count": 1
+      "ok": false
     }
   ],
   "items": [
@@ -61,18 +60,6 @@
       "rejected": false
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T20:39:11+00:00",
-      "source": "BBC Sport",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
       "title": "Everton to open talks with Espanyol striker Fernandez",
       "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
@@ -91,18 +78,6 @@
       "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T19:07:30+00:00",
       "source": "BBC Sport",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
-      "title": "PROFILE | Moussa Niakhaté – Lyon’s gamble pays off",
-      "summary": "Eyebrows were raised when Olympique Lyonnais broke their transfer record to sign Moussa Niakhaté from Nottingham Forest in July 2024. The €31.9m fee represented a significant investment, particularly for a…",
-      "link": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
-      "pubDate": "2026-12-31T17:39:11+00:00",
-      "source": "Get French Football News",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
