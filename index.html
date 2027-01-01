@@ -8,21 +8,33 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><div class="logo">↔</div><div><b>MERCATO <span>LIVE</span></b><small>LE FOOTBALL BOUGE. ON LE SAIT.</small></div></div>
+  <div class="brand"><div class="logo">↔</div><div><b>MERCATO <span>LIVE</span></b><small data-i18n="tagline">LE FOOTBALL BOUGE. ON LE SAIT.</small></div></div>
   <div class="connection" id="connection">PRÊT</div>
 </header>
 <main>
-  <section class="hero"><div class="eyebrow"><i></i> CENTRE DU MERCATO</div><h1>Le mercato<br><em>ne dort jamais.</em></h1><p>Les dernières infos transferts du football mondial.</p>
-  <div class="stats"><div><b id="total">—</b><small>ARTICLES</small></div><div><b>MONDE</b><small>COUVERTURE</small></div><div><b id="updated">—</b><small>DERNIÈRE MAJ</small></div></div></section>
-  <section class="toolbar"><div class="section-title">Fil du mercato <span class="live"><i></i> ACTUALITÉS</span></div><button id="refresh" class="refresh">↻ Actualiser</button></section>
-  <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher un joueur, club ou pays…" autocomplete="off"></div>
-  <nav class="filters" aria-label="Filtres">
-    <button class="active" data-filter="Tous">Tout</button><button data-filter="Officiel">Officiels</button><button data-filter="Négociation">Négociations</button><button data-filter="Rumeur">Rumeurs</button>
-  </nav>
-  <div class="source-line" id="sourceLine">Sources : Transfermarkt, BBC Sport, The Guardian et Get French Football News</div>
-  <div id="feed" class="feed"><div class="loading">Chargement des actualités…</div></div>
-  <div class="notice"><b>À savoir :</b> les articles proviennent de flux RSS publics. Le classement Officiel / Négociation / Rumeur est automatique à partir du titre et du résumé : il peut se tromper. Ouvre toujours l'article d'origine pour vérifier. Les mises à jour dépendent de la fréquence de publication et du cache des sources.</div>
+  <section class="hero"><div class="eyebrow"><i></i> <span data-i18n="eyebrow">CENTRE DU MERCATO</span></div><h1><span data-i18n="hero1">Le mercato</span><br><em data-i18n="hero2">ne dort jamais.</em></h1><p data-i18n="heroText">Les dernières infos transferts du football mondial.</p>
+  <div class="stats"><div><b id="total">—</b><small data-i18n="articles">ARTICLES</small></div><div><b data-i18n="world">MONDE</b><small data-i18n="coverage">COUVERTURE</small></div><div><b id="updated">—</b><small data-i18n="lastUpdate">DERNIÈRE MAJ</small></div></div></section>
+  <section class="toolbar"><div class="section-title" id="viewTitle">Fil du mercato <span class="live"><i></i> <span data-i18n="news">ACTUALITÉS</span></span></div><button id="refresh" class="refresh" type="button">↻ <span data-i18n="refresh">Actualiser</span></button></section>
+  <section id="newsView">
+    <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher un joueur, club ou pays…" data-i18n-placeholder="searchPlaceholder" autocomplete="off"></div>
+    <nav class="filters" aria-label="Filtres">
+      <button class="active" data-filter="Tous" data-i18n="all">Tout</button><button data-filter="Officiel" data-i18n="officials">Officiels</button><button data-filter="Négociation" data-i18n="negotiations">Négociations</button><button data-filter="Rumeur" data-i18n="rumours">Rumeurs</button>
+    </nav>
+    <div class="source-line" id="sourceLine">Sources : Transfermarkt, BBC Sport, The Guardian et Get French Football News</div>
+    <div id="feed" class="feed"><div class="loading" data-i18n="loading">Chargement des actualités…</div></div>
+  </section>
+  <section id="favoritesView" class="hidden"><p class="panel-intro" data-i18n="favoritesIntro">Retrouve ici les articles que tu as enregistrés.</p><div id="favoritesFeed" class="feed"></div></section>
+  <section id="settingsView" class="hidden">
+    <div class="settings-card"><h2 data-i18n="preferences">Préférences</h2><label for="language" data-i18n="language">Langue de l’application</label><select id="language" class="language-select"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="pt">🇵🇹 Português</option><option value="it">🇮🇹 Italiano</option></select><p class="settings-note" data-i18n="languageNote">Les titres et résumés des articles restent dans la langue de leur média d’origine.</p></div>
+    <div class="settings-card"><h2 data-i18n="about">À propos</h2><p data-i18n="aboutText">Mercato Live rassemble des actualités publiées par des médias externes. Les liens ouvrent les articles d’origine.</p><p class="settings-note" data-i18n="version">Version 3.0 · Interface multilingue</p></div>
+  </section>
+  <div class="notice" id="notice"><b data-i18n="noteLabel">À savoir :</b> <span data-i18n="noticeText">les articles proviennent de flux RSS publics. Le classement est automatique et peut se tromper. Ouvre l'article d'origine pour vérifier.</span></div>
 </main>
-<footer><div class="tab selected">⌂<small>ACTUALITÉS</small></div><div class="tab">☆<small>FAVORIS</small></div><div class="tab">◎<small>RECHERCHE</small></div><div class="tab">☰<small>PARAMÈTRES</small></div></footer>
+<footer>
+  <button class="tab selected" data-view="news" type="button"><span class="tab-icon">⌂</span><small data-i18n="newsTab">ACTUALITÉS</small></button>
+  <button class="tab" data-view="favorites" type="button"><span class="tab-icon">☆</span><small data-i18n="favoritesTab">FAVORIS</small></button>
+  <button class="tab" data-view="search" type="button"><span class="tab-icon">◎</span><small data-i18n="searchTab">RECHERCHE</small></button>
+  <button class="tab" data-view="settings" type="button"><span class="tab-icon">☰</span><small data-i18n="settingsTab">PARAMÈTRES</small></button>
+</footer>
 <script src="app.js"></script>
 </body></html>

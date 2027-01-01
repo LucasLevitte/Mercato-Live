@@ -1,23 +1,7 @@
-MERCATO LIVE — VERSION 2
+MERCATO LIVE V3
 
-Application web mobile installable (PWA), interface française et thème sombre.
+Version 3 adds working bottom navigation, saved articles (favourites), search tab shortcut, and six interface languages: French, English, Spanish, German, Portuguese and Italian.
 
-NOUVEAUTÉS
-- Chargement d'actualités depuis quatre flux RSS publics : Transfermarkt, BBC Sport, The Guardian (rubrique Transfer Window), Get French Football News.
-- Conversion RSS/JSON par rss2json (API appelée depuis le navigateur, sans clé pour les fonctions de base).
-- Recherche, filtres et ouverture de l'article d'origine.
-- Classement automatique des titres en Officiel / Négociation / Rumeur.
+The selected language and saved article URLs are stored locally in the browser. Article headlines and summaries remain in the publisher's original language. RSS feeds are loaded through RSS2JSON; availability and refresh timing depend on the external service and feed providers. Classification as official / negotiation / rumour is heuristic and can be wrong.
 
-IMPORTANT
-- Le classement est une estimation par mots-clés, pas une vérification journalistique. Toujours ouvrir la source avant de considérer une opération comme officielle.
-- La fraîcheur dépend des éditeurs RSS et du cache de rss2json. Ce n'est pas une alerte instantanée garantie.
-- L'application nécessite une connexion Internet pour charger les articles.
-- La disponibilité de l'API et les conditions du service tiers peuvent évoluer.
-
-INSTALLATION
-1. Héberger le contenu du dossier sur un hébergement HTTPS statique (par exemple GitHub Pages ou Netlify, selon leurs conditions en vigueur).
-2. Ouvrir l'URL HTTPS sur Android avec Chrome.
-3. Menu Chrome > Ajouter à l'écran d'accueil / Installer l'application.
-
-AUCUN COMPTE NI CLÉ API N'EST CONFIGURÉ DANS CETTE VERSION.
-Aucun APK natif n'est fourni. Le projet est une PWA.
+Deploy the contents of this folder to the root of your GitHub Pages repository (main branch, / root). After deployment, refresh the site. If it is installed as a PWA, close and reopen it or reload it once so the new service worker cache is used.
