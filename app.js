@@ -57,20 +57,25 @@ async function loadFeed(source){
 async function loadCollectedFeed(){
  const response=await fetch("./data/news.json?ts="+Date.now(),{cache:"no-store"});
  if(!response.ok)throw new Error("Fichier automatique indisponible");
+
  const data=await response.json();
  if(!Array.isArray(data.items))throw new Error("Format JSON invalide");
- return data.items.map(item=>{
-  const x={
-   title:cleanText(item.title),
-   summary:cleanText(item.summary||"").slice(0,2200),
-   description:item.summary||"",
-   link:item.link,
-   pubDate:item.pubDate,
-   source:item.source||"Mercato Live",
-   verified:item.verified===true
-  };
-  return {...x,status:classify(x)};
- }).filter(x=>x.title&&x.link);
+
+ return data.items
+  .filter(item=>item.approved===true && item.rejected!==true && item.verified===true)
+  .map(item=>{
+   const x={
+    title:cleanText(item.title),
+    summary:cleanText(item.summary||"").slice(0,2200),
+    description:item.summary||"",
+    link:item.link,
+    pubDate:item.pubDate,
+    source:item.source||"Mercato Live",
+    verified:true
+   };
+   return {...x,status:item.status||"Rumeur"};
+  })
+  .filter(x=>x.title&&x.link);
 }
 
 async function refresh(){
