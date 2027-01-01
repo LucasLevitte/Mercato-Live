@@ -46,8 +46,82 @@ function emptyMessage(message){const el=document.createElement("div");el.classNa
 function render(){const q=search.value.trim().toLocaleLowerCase(lang);const shown=allItems.filter(x=>(filter==="Tous"||x.status===filter)&&`${x.title} ${x.summary} ${x.source}`.toLocaleLowerCase(lang).includes(q));$("#total").textContent=String(shown.length);feed.replaceChildren();if(!shown.length){feed.append(emptyMessage(allItems.length?tr("emptySearch"):tr("emptyFeed")));return;}shown.forEach(item=>feed.append(makeCard(item)));}
 function renderFavorites(){const target=$("#favoritesFeed");target.replaceChildren();const saved=[...favorites.values()].map(item=>allItems.find(x=>x.link===item.link)||item).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));if(!saved.length){target.append(emptyMessage(tr("emptyFavorites")));return;}saved.forEach(item=>target.append(makeCard(item)));}
 function toggleFavorite(item){if(favorites.has(item.link))favorites.delete(item.link);else favorites.set(item.link,item);localStorage.setItem("ml-favorites",JSON.stringify([...favorites.values()]));render();renderFavorites();}
-async function loadFeed(source){const response=await fetch(API+encodeURIComponent(source.url),{cache:"no-store"});if(!response.ok)throw new Error(`HTTP ${response.status}`);const data=await response.json();if(data.status!=="ok"||!Array.isArray(data.items))throw new Error("Flux indisponible");return data.items.map(item=>({title:cleanText(item.title),summary:cleanText(item.description||item.content||"").slice(0,2200),link:item.link,pubDate:item.pubDate,source:source.name})).filter(x=>x.title&&x.link&&transferWords.test(`${x.title} ${x.summary}`)).map(x=>({...x,status:classify(x)}));}
-async function refresh(){if(loading)return;loading=true;const button=$("#refresh"),connection=$("#connection");button.disabled=true;button.textContent="↻ …";connection.textContent=tr("updating");connection.className="connection busy";const results=await Promise.allSettled(SOURCES.map(loadFeed));const merged=[];let ok=0;results.forEach(r=>{if(r.status==="fulfilled"){ok++;merged.push(...r.value)}});const seen=new Set();allItems=merged.filter(item=>{if(seen.has(item.link))return false;seen.add(item.link);return true;}).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));$("#updated").textContent=new Date().toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"});connection.textContent=ok?`${ok}/${SOURCES.length} ${lang==="fr"?"SOURCES":"SOURCES"}`:tr("offline");connection.className="connection "+(ok?"good":"bad");if(!ok){feed.replaceChildren(emptyMessage(tr("noConnection")));$("#total").textContent="0";}else{await Promise.allSettled(allItems.slice(0,18).map(translateItem));render();}renderFavorites();button.disabled=false;button.textContent="↻ "+tr("refresh");loading=false;}
+async function loadFeed(source){
+ const response=await fetch(API+encodeURIComponent(source.url),{cache:"no-store"});
+ if(!response.ok)throw new Error(`HTTP ${response.status}`);
+ const data=await response.json();
+ if(data.status!=="ok"||!Array.isArray(data.items))throw new Error("Flux indisponible");
+ return data.items.map(item=>({title:cleanText(item.title),summary:cleanText(item.description||item.content||"").slice(0,2200),link:item.link,pubDate:item.pubDate,source:source.name})).filter(x=>x.title&&x.link&&transferWords.test(`${x.title} ${x.summary}`)).map(x=>({...x,status:classify(x)}));
+}
+
+async function loadCollectedFeed(){
+ const response=await fetch("./data/news.json?ts="+Date.now(),{cache:"no-store"});
+ if(!response.ok)throw new Error("Fichier automatique indisponible");
+ const data=await response.json();
+ if(!Array.isArray(data.items))throw new Error("Format JSON invalide");
+ return data.items.map(item=>{
+  const x={
+   title:cleanText(item.title),
+   summary:cleanText(item.summary||"").slice(0,2200),
+   description:item.summary||"",
+   link:item.link,
+   pubDate:item.pubDate,
+   source:item.source||"Mercato Live",
+   verified:item.verified===true
+  };
+  return {...x,status:classify(x)};
+ }).filter(x=>x.title&&x.link);
+}
+
+async function refresh(){
+ if(loading)return;
+ loading=true;
+ const button=$("#refresh"),connection=$("#connection");
+ button.disabled=true;
+ button.textContent="↻ …";
+ connection.textContent=tr("updating");
+ connection.className="connection busy";
+
+ let merged=[],ok=0,usedJson=false;
+
+ try{
+  merged=await loadCollectedFeed();
+  ok=merged.length?1:0;
+  usedJson=true;
+ }catch(error){
+  const results=await Promise.allSettled(SOURCES.map(loadFeed));
+  results.forEach(r=>{
+   if(r.status==="fulfilled"){
+    ok++;
+    merged.push(...r.value);
+   }
+  });
+ }
+
+ const seen=new Set();
+ allItems=merged.filter(item=>{
+  if(seen.has(item.link))return false;
+  seen.add(item.link);
+  return true;
+ }).sort((a,b)=>new Date(b.pubDate)-new Date(a.pubDate));
+
+ $("#updated").textContent=new Date().toLocaleTimeString(lang,{hour:"2-digit",minute:"2-digit"});
+ connection.textContent=ok?(usedJson?"FLUX AUTOMATIQUE":`${ok}/${SOURCES.length} SOURCES`):tr("offline");
+ connection.className="connection "+(ok?"good":"bad");
+
+ if(!ok){
+  feed.replaceChildren(emptyMessage(tr("noConnection")));
+  $("#total").textContent="0";
+ }else{
+  await Promise.allSettled(allItems.slice(0,18).map(translateItem));
+  render();
+ }
+
+ renderFavorites();
+ button.disabled=false;
+ button.textContent="↻ "+tr("refresh");
+ loading=false;
+}
 function setView(view){currentView=view;$("#newsView").classList.toggle("hidden",view!=="news");$("#favoritesView").classList.toggle("hidden",view!=="favorites");$("#settingsView").classList.toggle("hidden",view!=="settings");$("#articleView").classList.toggle("hidden",view!=="article");$("#notice").classList.toggle("hidden",view==="settings");document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("selected",b.dataset.view===view||(view==="search"&&b.dataset.view==="news")));if(view==="favorites")renderFavorites();if(view==="search"){setView("news");search.focus();search.scrollIntoView({behavior:"smooth",block:"center"});}}
 function applyLanguage(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=tr(el.dataset.i18n)});document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>el.placeholder=tr(el.dataset.i18nPlaceholder));$("#language").value=lang;$("#sourceLine").textContent=tr("sourceLine");$("#refresh").textContent="↻ "+tr("refresh");if(allItems.length){render();Promise.allSettled(allItems.slice(0,18).map(translateItem)).then(()=>{render();renderFavorites();if(currentView==="article")renderArticle();});}renderFavorites();if(currentView==="article")renderArticle();}
 document.querySelectorAll("[data-filter]").forEach(button=>button.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(x=>x.classList.remove("active"));button.classList.add("active");filter=button.dataset.filter;render();}));
