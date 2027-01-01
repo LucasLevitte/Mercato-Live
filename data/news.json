@@ -1,0 +1,317 @@
+{
+  "generatedAt": "2027-01-01T06:26:42.966338+00:00",
+  "collectionIntervalMinutes": 15,
+  "sources": [
+    {
+      "source": "Transfermarkt",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "BBC Sport",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "The Guardian",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "source": "Get French Football News",
+      "ok": false
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Sunderland weren’t quite enough to convince Mauricio Pochettino that his squad doesn’t need major investment this month. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s title charge. Sadly for Poch – and Freiburg’s title charge – Bayern Munich are also interested in the Croatia striker. Continue reading...",
+      "link": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "pubDate": "2027-01-01T00:00:05+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs. However, the clause increases by €10m (£8m) on 15 January and the Merseyside club have made their move. Fernández has scored 10 times in 18 matches this season, including nine goals in the league, and David Moyes is desperate for reinforcements up front. A shambolic summer transfer window left him with just the raw Thierno Barry, who has 13 goals so far –, including seven in the league, as his only striker. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "pubDate": "2026-12-31T21:00:19+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T20:39:11+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T20:03:49+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "title": "The men's footballers who could be on the move in January",
+      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T19:07:30+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
+      "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
+      "summary": "Premier League clubs spent a mouth-watering record sum on transfer fees across the summer window as they splashed over €4 billion in an attempt to best compete in the world's most valuable...",
+      "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
+      "pubDate": "2026-12-31T17:09:59+01:00",
+      "source": "Transfermarkt",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "title": "'Make or break' - Championship transfer window preview",
+      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T12:49:00+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T08:05:56+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have suggested Arsenal need something different. They are targeting Antonio Nusa but the Norway forward will not come cheap: RB Leipzig value him at €100m (£83.5m) and have said he won’t be sold in January . Arsenal have also been linked with Brentford’s Kevin Schade and Alphadjo Cisse of Milan. Arteta has insisted the club will only sign players who improve his squad. Rekindling their interest in Vinícius Júnior seems unlikely despite the Brazilian being out of favour at Real Madrid. Martín Zubimendi is one to watch given the Spain midfielder has rarely featured this season and has interest from La Liga clubs. Ed Aarons Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "pubDate": "2026-12-31T07:00:46+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+      "summary": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third minute of added time.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T23:15:21+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular league – just like the one in Spain” and said: “So why not? Right now, I see myself at Espanyol this Christmas. We’ll have to see what happens after that.” It has not taken long for suitors to emerge, with Everton thought to be willing to pay Fernández’s £29m release clause. Manchester United have also been linked with the Spain international, who has scored nine times in 17 La Liga appearances this season after joining Espanyol from the Portuguese side Braga in 2025. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+      "pubDate": "2026-12-30T13:04:08+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
+      "title": "Who were the top 10 most viewed player profiles in 2026 on Transfermarkt UK?",
+      "summary": "When somebody wants to know more about a footballer, whether he is a young star bursting onto the scene, a superstar at the top of his game, or an older legend still rewinding back the years, there...",
+      "link": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
+      "pubDate": "2026-12-29T09:00:00+01:00",
+      "source": "Transfermarkt",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "title": "The potential striker signings that could save a club's season",
+      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T08:21:46+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "summary": "All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide Continue reading...",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+      "pubDate": "2026-12-28T10:00:19+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "summary": "Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide Continue reading...",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "pubDate": "2026-12-28T10:00:16+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "summary": "Loans have become big business for clubs in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T08:46:22+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.transfermarkt.co.uk/palmer-5th-lewis-skelly-11th-ampadu-40th-the-50-most-valuable-british-players-in-the-world/view/news/488825",
+      "title": "The top 50 most valuable British footballers with Jude Bellingham 1st & Cole Palmer 5th",
+      "summary": "The latest Transfermarkt market value update season has come to a close with full updates taking place across Europe's top leagues. Now that the dust is settled, we can take a look at the latest...",
+      "link": "https://www.transfermarkt.co.uk/palmer-5th-lewis-skelly-11th-ampadu-40th-the-50-most-valuable-british-players-in-the-world/view/news/488825",
+      "pubDate": "2026-12-23T09:57:20+01:00",
+      "source": "Transfermarkt",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It was revealed on Monday that Chelsea were interested in bringing back the Australia striker , for whom she scored a club record-equalling 116 goals in all competitions during her six-and-a-half-year spell between 2020 and the summer of 2026. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "pubDate": "2026-12-22T16:32:04+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro League side Al-Hilal, in a blow to ­Mauricio Pochettino as the head coach looks to strengthen his side and get the club out of trouble at the bottom of the Premier League. United had targeted Watkins as a potential winter window signing, while recognising that completing a deal for the 30‑year‑old striker may prove difficult. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "pubDate": "2026-12-21T19:10:44+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "Mikel Arteta would like to add another attacker Leipzig ‘will keep Antonio beyond winter window’ Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window. Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back league titles for the first time since the 1930s. Arsenal have identified Nusa, who has scored 10 goals and provided nine assists for Leipzig this season in all competitions, as a target due to his creativity and pace after allowing Gabriel Martinelli to leave for Saudi Arabia in the summer and not replacing the Brazilian. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "pubDate": "2026-12-17T20:14:44+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+      "title": "All done deals from September-December 2026",
+      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-05T13:44:24+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
+      "title": "Ten of the best-value deals from this summer’s transfer window",
+      "summary": "From veteran strikers to exciting young talents, here are 10 signings who could prove to be bargains for their new teams Even in this era of relentless transfer inflation, a fee of more than £20m does not usually represent a bargain. Roma’s move for the Porto playmaker Mora may be an exception, though. Now 19, he has been on the radar of Europe’s elite teams since starring for Porto’s B-team at 15, and Porto were braced for his €70m (£59.5m) release clause to be met in the summer of 2025. That didn’t happen and Mora then fell out of favour under the new head coach, Francesco Farioli . Roma swooped with an offer of €25m (£21.4m), plus a 50% sell-on fee which can be bought out. The potential move also intrigued Mora, who was eager to play under Gian Piero Gasperini. “He played a big part in my decision to come here because he likes players with my qualities, and I’m a fan of the way he wants his teams to play,” Mora said. The early signs are positive, with Mora netting his first Roma goal against Lecce as the Giallorossi made a flying start in Serie A. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
+      "pubDate": "2026-09-23T11:25:10+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "title": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
+      "summary": "Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Première Ligue and Serie A Femminile as well as a club-by-club guide Men’s transfer window interactive guide Continue reading...",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
+      "pubDate": "2026-09-22T08:59:39+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-new-contract-xabi-alonso",
+      "title": "Chelsea hand Pedro Neto new deal in wake of his rejecting Manchester City",
+      "summary": "Winger shining after summer pursuit by several clubs Chelsea felt selling Fernández to City was right move Chelsea have rewarded Pedro Neto’s strong start to the season and commitment to the club by handing the winger a new contract. The Portugal international had summer interest from several Premier League clubs including Manchester City, but indicated a desire to stay and play for Xabi Alonso. He has signed a five-year deal with the option of an extra year and is to receive a pay rise. Alonso has used Neto as an attacking wingback and the 26-year-old has scored twice in five appearances. Neto, who has registered 40 goal involvements since joining from Wolves for £54m in 2024, follows other leading players at Chelsea in signing new deals. João Pedro, Reece James and Moisés Caicedo have received improved terms this year, and Cole Palmer signed a new deal in 2024 and committed his future to the club in an interview with the Guardian last season. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/11/chelsea-pedro-neto-new-contract-xabi-alonso",
+      "pubDate": "2026-09-11T12:55:05+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending",
+      "title": "MLS’s transfer window and the spending line that keeps going up",
+      "summary": "Summer spending across the league’s 30 clubs has ballooned. Here are three takeaways from the league’s transfer window With the shadow of the 2026 World Cup hanging over the league and a potential set of rule changes looming, Major League Soccer’s summer transfer window was one defined by uncertainty, diverse strategies and record spending. It was the fourth transfer window since MLS allowed clubs to purchase players from other clubs using traditional transfer fees rather than general allocation money (GAM), the intraleague currency system. The new rule, which is now being used more frequently, has helped account for rapid growth in league expenditure, as has increased GAM allotted to each club. These trends have been seen broadly over the last two seasons, but this past window took it to a new level, smashing the previous record for summer spending. This summer, MLS teams spent 65% more year-over-year, with a total of nearly $190m spent, accounting for 45% of the 2026 total. The above factors combined to create one of the most consequential transfer windows in MLS history, which may give a glimpse into the league’s future trajectory. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending",
+      "pubDate": "2026-09-08T17:00:44+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-the-premier-leagues-big-spenders",
+      "title": "A window tax to curb the Premier League’s big spenders | Brief letters",
+      "summary": "Transfer window | Ski Sunday axed | Bond markets | Bursting the nominative determinism bubble | Grave conclusion Barney Ronay makes a lot of good points in his article about the recent Premier League transfer window ( Premier League money has lost all meaning amid chaotic spectacle of excess, 2 September ). I have one suggestion to add: a windfall tax. Levied on the spenders, it could raise money for the grassroots of the game and might act as an incentive to reduce the ludicrous fees being splashed around, which, as Ronay points out, are eventually paid for by the fans. We could call it a window tax. Kevin Quinn Musselburgh, East Lothian • Sad to hear Ski Sunday is being axed ( Report, 1 September ). It is essential viewing for me. Once the rousing signature tune is over, the commentary from a far-off land about a sport I know nothing about, accompanied by gentle swishing and cowbells, has me in a deep afternoon nap in seconds. Irreplaceable. Steve Readings Broomfield, Essex Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-the-premier-leagues-big-spenders",
+      "pubDate": "2026-09-04T16:53:12+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/03/andoni-iraola-defends-liverpool-transfer-strategy-turned-down-options",
+      "title": "Andoni Iraola defends Liverpool opting against throwing ‘crazy money’ at short-term fixes",
+      "summary": "‘It’s better to look a little further than the next game’ Head coach ‘happy with the four wingers we have’ Andoni Iraola has defended Liverpool’s summer transfer strategy and said the club were right not to pay “crazy money” for short-term fixes while Hugo Ekitiké, Conor Bradley and Giovanni Leoni are recovering from serious injuries. Liverpool had the highest net spend in the Premier League, with Bradley Barcola, signed for a potential £123m, added on Monday to a front line that includes the £125m Alexander Isak and £116m Florian Wirtz. Barcola could make his debut at Ipswich on Friday, despite not featuring for Paris Saint-Germain this season. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/03/andoni-iraola-defends-liverpool-transfer-strategy-turned-down-options",
+      "pubDate": "2026-09-03T21:30:10+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.theguardian.com/football/2026/sep/03/gabriel-martinelli-leaves-arsenal-al-hilal",
+      "title": "Gabriel Martinelli leaves Arsenal for Saudi Arabian club Al-Hilal in £60m deal",
+      "summary": "Forward follows Gabriel Jesus out of champions Richarlison not in Tottenham’s Premier League squad Arsenal have confirmed Gabriel Martinelli has joined the Saudi Arabian side Al-Hilal for £60m. It is understood the deal for Brazil forward includes a sell-on clause. Martinelli, who joined Arsenal from Ituano in 2019, has fallen down the pecking order at the Emirates despite being part of the squad that won the Premier League title last season. His fee surpasses the previous record £40m received by Arsenal when they sold Alex Oxlade-Chamberlain to Liverpool in 2017. Continue reading...",
+      "link": "https://www.theguardian.com/football/2026/sep/03/gabriel-martinelli-leaves-arsenal-al-hilal",
+      "pubDate": "2026-09-03T17:26:25+00:00",
+      "source": "The Guardian",
+      "status": "À vérifier",
+      "verified": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss",
+      "title": "The country that doesn't play football... yet",
+      "summary": "Nauru is the only nation to have never played an official international football match and hardly anyone there plays the game. Is that about to change?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-07-21T05:47:13+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false
+    }
+  ]
+}
