@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:17:07.878350+00:00",
+  "generatedAt": "2027-01-02T11:02:40.489022+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -19,47 +19,10 @@
     },
     {
       "source": "Get French Football News",
-      "ok": true,
-      "count": 3
+      "ok": false
     }
   ],
   "items": [
-    {
-      "id": "https://www.getfootballnewsfrance.com/2027/official-rc-lens-terminate-franjo-ivanovics-loan-move/",
-      "title": "Official | RC Lens terminate Franjo Ivanovic’s loan move",
-      "summary": "Franjo Ivanovic’s (23) loan move to RC Lens has been cut short, prompting the Croatian international to return to parent club SL Benfica, both clubs have announced. Ivanovic made a…",
-      "link": "https://www.getfootballnewsfrance.com/2027/official-rc-lens-terminate-franjo-ivanovics-loan-move/",
-      "pubDate": "2027-01-01T20:41:12+00:00",
-      "source": "Get French Football News",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.getfootballnewsfrance.com/2027/as-roma-loanee-robinio-vaz-to-leave-hull-city/",
-      "title": "AS Roma loanee Robinio Vaz to leave Hull City",
-      "summary": "AS Roma loanee Robinio Vaz (19) is expected to leave Hull City FC during the 2027 winter transfer window, according to Foot Mercato. Hull City manager Sergej Jakirovic revealed on…",
-      "link": "https://www.getfootballnewsfrance.com/2027/as-roma-loanee-robinio-vaz-to-leave-hull-city/",
-      "pubDate": "2027-01-01T20:22:00+00:00",
-      "source": "Get French Football News",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/",
-      "title": "PSG target Kenan Yildiz rejects Arsenal move",
-      "summary": "Juventus winger Kenan Yildiz (21) favours a move to PSG rather than joining Arsenal, according to Foot Mercato. The Türkiye international striker is courted by the back-to-back UEFA Champions League…",
-      "link": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/",
-      "pubDate": "2027-01-01T19:56:36+00:00",
-      "source": "Get French Football News",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
       "title": "All done deals from January 2027",
