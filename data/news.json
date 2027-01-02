@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-02T06:10:29.540166+00:00",
+  "generatedAt": "2027-01-02T07:14:43.573500+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
       "source": "Transfermarkt",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "source": "The Guardian",
@@ -145,18 +145,6 @@
       "rejected": false
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T08:05:56+00:00",
-      "source": "BBC Sport",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
       "id": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
       "title": "January transfer window 2027: what every Premier League club wants",
       "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have suggested Arsenal need something different. They are targeting Antonio Nusa but the Norway forward will not come cheap: RB Leipzig value him at €100m (£83.5m) and have said he won’t be sold in January . Arsenal have also been linked with Brentford’s Kevin Schade and Alphadjo Cisse of Milan. Arteta has insisted the club will only sign players who improve his squad. Rekindling their interest in Vinícius Júnior seems unlikely despite the Brazilian being out of favour at Real Madrid. Martín Zubimendi is one to watch given the Spain midfielder has rarely featured this season and has interest from La Liga clubs. Ed Aarons Continue reading...",
@@ -223,18 +211,6 @@
       "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
       "pubDate": "2026-12-28T10:00:16+00:00",
       "source": "The Guardian",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.transfermarkt.co.uk/palmer-5th-lewis-skelly-11th-ampadu-40th-the-50-most-valuable-british-players-in-the-world/view/news/488825",
-      "title": "The top 50 most valuable British footballers with Jude Bellingham 1st & Cole Palmer 5th",
-      "summary": "The latest Transfermarkt market value update season has come to a close with full updates taking place across Europe's top leagues. Now that the dust is settled, we can take a look at the latest...",
-      "link": "https://www.transfermarkt.co.uk/palmer-5th-lewis-skelly-11th-ampadu-40th-the-50-most-valuable-british-players-in-the-world/view/news/488825",
-      "pubDate": "2026-12-23T09:57:20+01:00",
-      "source": "Transfermarkt",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
