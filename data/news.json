@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:30:22.354247+00:00",
+  "generatedAt": "2027-01-02T00:15:56.287424+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "source": "The Guardian",
@@ -20,7 +20,7 @@
     {
       "source": "Get French Football News",
       "ok": true,
-      "count": 4
+      "count": 3
     }
   ],
   "items": [
@@ -121,18 +121,6 @@
       "rejected": false
     },
     {
-      "id": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
-      "title": "PROFILE | Moussa Niakhaté – Lyon’s gamble pays off",
-      "summary": "Eyebrows were raised when Olympique Lyonnais broke their transfer record to sign Moussa Niakhaté from Nottingham Forest in July 2024. The €31.9m fee represented a significant investment, particularly for a…",
-      "link": "https://www.getfootballnewsfrance.com/2026/profile-moussa-niakhate-lyons-gamble-pays-off/",
-      "pubDate": "2026-12-31T17:39:11+00:00",
-      "source": "Get French Football News",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
       "id": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
       "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
       "summary": "Premier League clubs spent a mouth-watering record sum on transfer fees across the summer window as they splashed over €4 billion in an attempt to best compete in the world's most valuable...",
@@ -211,18 +199,6 @@
       "link": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
       "pubDate": "2026-12-29T09:00:00+01:00",
       "source": "Transfermarkt",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "title": "The potential striker signings that could save a club's season",
-      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T08:21:46+00:00",
-      "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
