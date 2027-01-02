@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:02:40.489022+00:00",
+  "generatedAt": "2027-01-02T11:46:08.420635+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "source": "The Guardian",
@@ -101,6 +101,18 @@
       "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T12:49:00+00:00",
+      "source": "BBC Sport",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T08:05:56+00:00",
       "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
